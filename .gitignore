@@ -1,0 +1,6 @@
+node_modules/
+.env
+serverFirebase.js
+mega
+megacodeit-firebase-adminsdk-fbsvc-e4cda0881e.json
+serviceAccountKey.json
